@@ -3,7 +3,7 @@
 ## **Whole new Food Recipe Guide Book 📖**
 ---
 
-Odin Recipes is a whole new recipe website that enables beginners/noobs 😀 prepare a food but not only food a food that makes you forget where you are at the moment 🧘. I know it's a bit exaggerated but it's part of the process.
+Odin Recipes is a whole new recipe website that enables beginners/starters 😀 prepare a food but not only food a food that makes you forget where you are at the moment 🧘. I know it's a bit exaggerated but it's part of the process.
 
 It gives all information to prepare Michelin star ⭐ level food/cuisine 🤌 and impress not only yourself also people around you.
 
